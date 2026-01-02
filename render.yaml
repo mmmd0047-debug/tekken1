@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: tekken-bot
+    env: python
+    buildCommand: pip install -r requirements_render.txt
+    startCommand: python tekken_bot_render.py
+    envVars:
+      - key: RENDER_ENVIRONMENT
+        value: true
+      - key: PORT
+        value: 8000
